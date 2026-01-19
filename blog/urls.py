@@ -20,6 +20,8 @@ from django.urls import path
 import product.views
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', product.views.index),
+    path("", product.views.home),
+    path("products/", product.views.product_list),
+    path("products/<int:product_id>/", product.views.product_detail),
 
 ]
