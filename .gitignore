@@ -1,0 +1,9 @@
+venv
+db.sqlite3
+.qodo
+**/__pycache__/**
+.env
+.DB_<Store
+*.py[cod]
+*.pyi
+media

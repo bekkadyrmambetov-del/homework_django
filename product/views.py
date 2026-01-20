@@ -5,7 +5,11 @@ from .models import Product
 
 
 """
-delect * from product;
+ыelect * from product;
+"""
+
+"""
+select * from product ILIKE where = "%phone%"
 """
 
 
